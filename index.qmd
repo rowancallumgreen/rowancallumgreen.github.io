@@ -21,4 +21,4 @@ This website is produced with quarto and you can find the github repo [here](htt
 
 Contact: rowan.green@ubc.ca
 
------------------------------------------------
+------------------------------------------------
