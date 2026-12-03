@@ -81,7 +81,7 @@
     "href": "Rthings.html",
     "title": "R things",
     "section": "",
-    "text": "This has loads of sounds which can be played in R. This can be especially useful if you’re running slow code and want to be notified to come back to it once it’s finished e.g.\n\nlibrary(beepr)\nSys.sleep(100)#fake long code - sleep system for 100 seconds\nbeepr::beep(sound=4)#work complete\n\nHonourable mention also to BRRR inspired by beepr which plays even more sounds though seems to be hard to download these days\n\n\n\nHow did I live before the in-and-out or assignment pipe ‘%&lt;&gt;%’? Simple and beautiful, take an object, do something to it and put it back in the same place.\n\nlibrary(magrittr)\nx&lt;-1:5\ny&lt;-2:6\ncbind(x,y)%&gt;%as.data.frame()-&gt;data\nknitr::kable(data)\n  # |  x|  y|\n  # |--:|--:|\n  # |  1|  2|\n  # |  2|  3|\n  # |  3|  4|\n  # |  4|  5|\n  # |  5|  6|\ndata%&lt;&gt;%dplyr::mutate(z=x+y)\nknitr::kable(data)\n  # |  x|  y|  z|\n  # |--:|--:|--:|\n  # |  1|  2|  3|\n  # |  2|  3|  5|\n  # |  3|  4|  7|\n  # |  4|  5|  9|\n  # |  5|  6| 11|"
+    "text": "I’ve had a lot of fun making small apps with shiny like this mutation simulator for a UBC undergraduate course: Mutation Rate Starter Activity\n\n\n\nThis has loads of sounds which can be played in R. This can be especially useful if you’re running slow code and want to be notified to come back to it once it’s finished e.g.\n\nlibrary(beepr)\nSys.sleep(100)#fake long code - sleep system for 100 seconds\nbeepr::beep(sound=4)#work complete\n\nHonourable mention also to BRRR inspired by beepr which plays even more sounds though seems to be hard to download these days\n\n\n\nHow did I live before the in-and-out or assignment pipe ‘%&lt;&gt;%’? Simple and beautiful, take an object, do something to it and put it back in the same place.\n\nlibrary(magrittr)\nx&lt;-1:5\ny&lt;-2:6\ncbind(x,y)%&gt;%as.data.frame()-&gt;data\nknitr::kable(data)\n  # |  x|  y|\n  # |--:|--:|\n  # |  1|  2|\n  # |  2|  3|\n  # |  3|  4|\n  # |  4|  5|\n  # |  5|  6|\ndata%&lt;&gt;%dplyr::mutate(z=x+y)\nknitr::kable(data)\n  # |  x|  y|  z|\n  # |--:|--:|--:|\n  # |  1|  2|  3|\n  # |  2|  3|  5|\n  # |  3|  4|  7|\n  # |  4|  5|  9|\n  # |  5|  6| 11|"
   },
   {
     "objectID": "Rthings.html#beeprbeepr",
@@ -110,5 +110,12 @@
     "title": "R things",
     "section": "",
     "text": "How did I live before the in-and-out or assignment pipe ‘%&lt;&gt;%’? Simple and beautiful, take an object, do something to it and put it back in the same place.\n\nlibrary(magrittr)\nx&lt;-1:5\ny&lt;-2:6\ncbind(x,y)%&gt;%as.data.frame()-&gt;data\nknitr::kable(data)\n  # |  x|  y|\n  # |--:|--:|\n  # |  1|  2|\n  # |  2|  3|\n  # |  3|  4|\n  # |  4|  5|\n  # |  5|  6|\ndata%&lt;&gt;%dplyr::mutate(z=x+y)\nknitr::kable(data)\n  # |  x|  y|  z|\n  # |--:|--:|--:|\n  # |  1|  2|  3|\n  # |  2|  3|  5|\n  # |  3|  4|  7|\n  # |  4|  5|  9|\n  # |  5|  6| 11|"
+  },
+  {
+    "objectID": "Rthings.html#shiny-shiny",
+    "href": "Rthings.html#shiny-shiny",
+    "title": "R things",
+    "section": "",
+    "text": "I’ve had a lot of fun making small apps with shiny like this mutation simulator for a UBC undergraduate course: Mutation Rate Starter Activity"
   }
 ]
