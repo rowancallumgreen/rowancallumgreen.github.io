@@ -16,6 +16,6 @@ website:
 
 format:
   html:
-    theme: lumen
+    theme: journal
     css: styles.css
     toc: true
