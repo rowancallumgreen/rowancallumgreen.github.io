@@ -6,6 +6,10 @@ bibliography: references.bib
 
 # Here are some of my favourite r things:
 
+## Shiny [@shiny]
+
+I've had a lot of fun making small apps with shiny like this mutation simulator for a UBC undergraduate course: [Mutation Rate Starter Activity](https://rowancallumgreen-mutations.share.connect.posit.cloud/)
+
 ## Beepr [@beepr]
 
 This has loads of sounds which can be played in R. This can be especially useful if you're running slow code and want to be notified to come back to it once it's finished e.g.

@@ -5,7 +5,7 @@ engine: knitr
 
 # **Dr Rowan Green**
 
-I am an evolutionary biologist interested the role of mutation rates and biases in pathogen evolution. I approach these questions with experimental, bioinformatic and quantitative tools. I am committed to collaboration and mentoring with extensive experience managing Bsc & Msc project students. 
+I am an evolutionary biologist interested the role of mutation rates and biases in pathogen evolution. I approach these questions with experimental, bioinformatic and quantitative tools. I am committed to collaboration and mentoring with extensive experience managing Bsc & Msc project students.
 
 # **Professional experience**
 
@@ -39,7 +39,7 @@ Poster presentations: Influenza Update Meeting, UK, 2025; Microbiology Society m
 
 # **Supervising and mentoring** 
 
-Since 2021 I have mentored 19 undergraduate honours project and Masters’ thesis students in the UK and Canada. I have supported project conceptualisation, experimental design, data acquisition, statistical analyses and project write up. I have coauthored publications with 7 of these students and have publications in prep with a further 5.
+Since 2021 I have mentored 19 undergraduate honours project and Masters’ thesis students in the UK (16) and Canada (3). I have supported project conceptualisation, experimental design, data acquisition, statistical analyses and project write up. I have coauthored publications with 9 of these students and have publications in prep with a further 2.
 
 # **Service**
 
@@ -47,7 +47,7 @@ Since 2021 I have mentored 19 undergraduate honours project and Masters’ thesi
 
 - Leadership team member R users at the University of Manchester (RUM) group 2023-2025. <https://rumgroup.github.io/allaboutrum/>
 
-- Peer-reviewer for Evolution Letters, Molecular Biology and Evolution, PLOS Biology & Microbiology 
+- Peer-reviewer for Evolution, Molecular Biology and Evolution, PLOS Biology & Microbiology 
 
 # **Funding**
 
