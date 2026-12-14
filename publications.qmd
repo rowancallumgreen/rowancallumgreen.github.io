@@ -34,6 +34,8 @@ Associated data and code: <https://osf.io/c8mda>
 
 Mutations during viral replication can produce cheat viruses, in the case of influenza these are deletion mutations of 100s-1000s of bases. Cheat viruses are capable of replicating only when using public goods provided by the standard virus and reduce the growth of the standard virus. Viral cheats have been considered as a novel class of antivirals for many viruses. In this study we characterise, for the first time, cheat viruses in a large set of natural samples. Using sequencing from \>10,000 H5N1 avian influenza cases we establish the natural diversity of cheat viruses. I am especially excited by characterizing the motifs found at deletion junctions, revealing the mutational processes leading to cheat formation.
 
+Associated data and code: <https://github.com/andrewrouth/FluDVG_H5N1_2026> / <https://github.com/rowancallumgreen/H5N1-graphs-and-stats>
+
 ### Preprints
 
 **Green R\***, Bawn M, Angus-Whiteoak A, Jago M, Whelan FJ, Lagator M, Hall N, Knight CG\*, Krašovec R\*. [Identifying rare spontaneous mutations through wildtype E. coli population sequencing.](https://doi.org/10.1101/2025.07.08.663732)**bioRxiv**. 2025 
